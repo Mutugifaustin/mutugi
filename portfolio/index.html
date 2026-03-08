@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+    <title>
+      MY PORTFOLIO
+    </title>
+    <head>
+<style>
+    body{
+        background: linear-gradient(335deg,rgba(8, 161, 182, 0.815),#15da4618,#720404,#666 )
+    
+    }
+    h1{
+   text-align: center;
+        background-color: rgb(231, 72, 24);
+        color: rgb(49, 7, 238);
+        opacity: 100%;
+    }
+    marquee{
+        background-color: rgb(247, 245, 243);
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        border-radius: 20rem 60rem 5rem 70rem;
+    
+    }
+    .card{
+       background :linear-gradient(331deg,#60a5fa,#047204);
+        border-style:none;
+      font-size: larger;
+      font-family:sans-serif;
+
+    }
+.container{
+    width: 200px;
+    height: 200px;
+    position:relative;
+    transform-style: preserve-3d;
+    transform:perspective(1000px)rotateX(-10d);
+    animation: gallery 20s linear infinite;
+    cursor: pointer;
+    margin:100px auto;
+}
+/*style for each image span*/
+.container span{
+    position:absolute;
+    top:0;
+    left:0;
+    width: 100%;
+height: 100%;
+transform-origin: center;
+transform-style: preserve-3d;
+align-items: center;
+}
+/*image style*/
+.container span imag{
+    position:absolute;
+    width: 6px;
+    height: 6px;
+    object-fit: cover;/*to ensure the image rotate without distoration*/
+    border-radius: 10px;
+    box-shadow:0 0 15px rgb(0,0,0,0.5);
+    border: 3px solid white;
+}
+/*position of each image in a circle*/
+.container span:nth-child(1){
+    transform:rotateY(0deg) translate(300px);
+}
+.container span:nth-child(2){
+    transform:rotateY(72deg) translate(300px);
+}
+.container span:nth-child(3){
+    transform:rotateY(144deg) translate(300px);
+}
+.container span:nth-child(1){
+    transform:rotateY(216deg) translate(300px);
+}
+.container span:nth-child(1){
+    transform:rotateY(288deg) translate(300px);
+}
+/*gallery animation*/
+@keyframes gallery{
+    0%{transform:perspective(1000px) rotateY(0deg)}
+}
+@keyframes gallery{
+    100%{transform:perspective(1000px) rotateY(360deg)}
+} 
+/*remove undefined classes or define them propery*/
+.w-40{width:40px;
+}
+.h-10{ height:10px;
+}
+.bg-blue-400{background-color:#60a5fa;}
+.animate-enter{
+    animation:slideIn 0.5s ease;
+}
+@keyframes slidein{
+    from{transform:translatex(-100%);
+    opacity:0;
+}
+to{
+    transform:translateX(0);opacity:1
+}
+}
+.form{
+   bottom: 100%;
+   position: relative;
+   
+}
+</style>
+    </head>
+    <body>
+        <h1>FAUSTIN MUTUGI's <marquee>portfolio</marquee> </h1>
+        <class id="introduction">
+            <h2>
+                <i>Hello there ,
+                    <div class="w-40 h-10 bg-blue-400 animate-enter"><mark> mutugi</mark></div></i>
+            </h2><div class ="card">
+            <i>I am a passonate web designer who is always ready to work and deliver the needs of the client,without hesitation when the task is given .</i></div>
+            <p>
+                below are my certificates 
+                
+            </p>
+        </class>
+       
+       <input>
+       <label><i>enter your email adress</i></label>     <div class="form1"></div>
+       <lable><i>enter</i></lable>     <div class="form2"></div>
+            <div class="form3"></div>
+            <div class="form4"></div></input></p>
+        <div class ="container">
+
+         <span style="--i:1"> <img src="cert1.jpeg"> </span>
+               <span style="--i:2"><img src="cert2.jpeg"> </span>
+               <span style="--i:3"> <img src="cert3.jpeg"> </span>
+               <span style="--i:4"><img src="cert4.jpeg"> </span>
+            <span style="--i:5"> <img src="cert5.jpeg"> </span>
+        </div>
+        
+    </body>
+</html>
